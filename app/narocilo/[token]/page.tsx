@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { decodeOrder } from "@/lib/orders";
 import { BRAND_NAME, hasStripe } from "@/lib/config";
 import { getStripe } from "@/lib/stripe";
-import { LENGTHS, formatEur, addonNames } from "@/lib/catalog";
+import { LENGTHS, formatEur } from "@/lib/catalog";
+import { addonNames } from "@/lib/orders";
 import { DemoFilmPlayer } from "@/components/DemoFilmPlayer";
 
 export const metadata = { title: `Status naročila – ${BRAND_NAME}` };

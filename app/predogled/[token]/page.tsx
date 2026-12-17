@@ -2,7 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { decodeOrder } from "@/lib/orders";
 import { BRAND_NAME, isDemoMode } from "@/lib/config";
-import { LENGTHS, formatEur, addonNames } from "@/lib/catalog";
+import { LENGTHS, formatEur } from "@/lib/catalog";
+import { addonNames } from "@/lib/orders";
 import { DemoFilmPlayer } from "@/components/DemoFilmPlayer";
 import { CheckoutButton } from "@/components/CheckoutButton";
 
