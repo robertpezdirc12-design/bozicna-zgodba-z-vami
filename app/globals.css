@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-pine-950: #07160f;
+  --color-pine-900: #0c2318;
+  --color-pine-800: #143526;
+  --color-pine-700: #1d4a34;
+  --color-cream: #f7f0e3;
+  --color-cream-2: #efe4d0;
+  --color-gold: #e0b05a;
+  --color-gold-2: #c9943a;
+  --color-berry: #b3383f;
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-fraunces);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: #07160f;
+  color: #f7f0e3;
+  font-family: var(--font-manrope), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+/* subtle grain overlay */
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+
+.snow {
+  background-image: radial-gradient(circle, rgba(255,255,255,0.5) 1px, transparent 1.5px);
+  background-size: 60px 60px;
+  animation: drift 18s linear infinite;
+}
+
+@keyframes drift {
+  from { background-position: 0 0; }
+  to { background-position: 60px 120px; }
+}
+
+@keyframes kenburns {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow { animation: none; }
+}
