@@ -2,8 +2,7 @@
 
 import { useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { LENGTHS, ADDONS, MAX_STORY, MAX_DEDICATION, MAX_PEOPLE, formatEur } from "@/lib/catalog";
-import { isOrderingOpen } from "@/lib/config";
+import { LENGTHS, ADDONS, MAX_STORY, MAX_DEDICATION, MAX_PEOPLE, formatEur, isOrderingOpen } from "@/lib/catalog";
 
 type Step = 1 | 2 | 3;
 
